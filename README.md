@@ -90,6 +90,7 @@ Crie um arquivo `.env` na raiz:
 ```env
 DATABASE_URL="file:./dev.db"
 JWT_SECRET="sua_chave_secreta"
+JWT_EXPIRES_IN="seu_tempo_de_expiracao"
 ```
 
 ### 4. Rodar as migrações do Prisma
@@ -114,20 +115,11 @@ npm test
 
 ## 📊 Diferenciais do Projeto
 
-✔ Arquitetura Hexagonal (nível pleno/sênior)  
-✔ Uso de DTOs + validação com Zod  
+✔ Arquitetura Hexagonal
+✔ Uso de DTOs + validação com class-validator  
 ✔ Autenticação completa (JWT + Refresh Token + bcrypt)  
 ✔ Testes unitários e integração com Jest e Supertest  
-✔ Estrutura de projeto limpa e escalável  
-✔ Preparado para CI/CD e Docker
-
----
-
-## 📌 Próximos Passos (para portfolio)
-
-- Adicionar documentação **Swagger/OpenAPI**
-- Configurar CI/CD com GitHub Actions
-- Deploy no Render/Vercel com Docker
+✔ Estrutura de projeto limpa e escalável
 
 ---
 
